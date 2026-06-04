@@ -1,0 +1,159 @@
+* {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        background-color: #f7f5f0;
+        color: #4a3e3d;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+      }
+
+      .container {
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 8px 24px rgba(74, 62, 61, 0.08);
+        width: 100%;
+        max-width: 550px;
+        overflow: hidden;
+        border-top: 5px solid #8c6239;
+      }
+
+      .header {
+        background-color: #8c6239;
+        color: #ffffff;
+        padding: 24px;
+        text-align: center;
+      }
+
+      .header h1 {
+        font-size: 24px;
+        font-weight: 600;
+        margin-bottom: 6px;
+        letter-spacing: 0.5px;
+      }
+
+      .header p {
+        font-size: 14px;
+        color: #f1e7dd;
+      }
+
+      form {
+        padding: 28px;
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      label {
+        display: block;
+        font-size: 14px;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: #5c4d4c;
+      }
+
+      input[type="text"],
+      input[type="number"],
+      input[type="file"] {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #d1c7bd;
+        border-radius: 6px;
+        font-size: 15px;
+        background-color: #faf9f6;
+        transition: all 0.3s ease;
+        color: #4a3e3d;
+      }
+
+      input[type="text"]:focus,
+      input[type="number"]:focus {
+        outline: none;
+        border-color: #8c6239;
+        background-color: #ffffff;
+        box-shadow: 0 0 0 3px rgba(140, 98, 57, 0.15);
+      }
+
+      input[type="file"] {
+        background-color: #ffffff;
+        cursor: pointer;
+        padding: 8px;
+      }
+
+      input[type="file"]::file-selector-button {
+        background-color: #e6dfd5;
+        color: #5c4d4c;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: 600;
+        margin-right: 12px;
+        transition: background-color 0.2s;
+      }
+
+      input[type="file"]::file-selector-button:hover {
+        background-color: #d1c7bd;
+      }
+
+      .btn-submit {
+        background-color: #8c6239;
+        color: #ffffff;
+        border: none;
+        border-radius: 6px;
+        padding: 14px 20px;
+        font-size: 16px;
+        font-weight: 600;
+        width: 100%;
+        cursor: pointer;
+        transition:
+          background-color 0.2s,
+          transform 0.1s;
+        margin-top: 10px;
+        box-shadow: 0 4px 6px rgba(140, 98, 57, 0.2);
+      }
+
+      .btn-submit:hover {
+        background-color: #734f2d;
+      }
+
+      .btn-submit:active {
+        transform: scale(0.98);
+      }
+
+      .status-message {
+        margin-top: 15px;
+        padding: 12px;
+        border-radius: 6px;
+        font-size: 14px;
+        text-align: center;
+        display: none;
+      }
+
+      .status-success {
+        background-color: #e6f4ea;
+        color: #137333;
+        border: 1px solid #ceead6;
+        display: block;
+      }
+
+      .status-error {
+        background-color: #fce8e6;
+        color: #c5221f;
+        border: 1px solid #fad2cf;
+        display: block;
+      }
+
+      .status-loading {
+        background-color: #e8f0fe;
+        color: #1a73e8;
+        border: 1px solid #d2e3fc;
+        display: block;
+      }

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pedido Cafeteria - Sistema de Requisições</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>George Coffee</h1>
+        <p>Formulário de Requisição de Itens</p>
+      </div>
+
+      <form id="cafeteriaForm">
+        <div class="form-group">
+          <label for="nomeSolicitante">Nome do Solicitante</label>
+          <input
+            type="text"
+            id="nomeSolicitante"
+            name="nomeSolicitante"
+            placeholder="Ex: Roberto Silva"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="lojaDestino">Loja de Destino</label>
+          <input
+            type="text"
+            id="lojaDestino"
+            name="lojaDestino"
+            placeholder="Ex: Unidade Centro, Shopping Recife"
+            required
+          />
+        </div>
+
+
+        <div class="form-group">
+          <label for="itemSolicitado">Item Solicitado (Detalhado)</label>
+          <input
+            type="text"
+            id="itemSolicitado"
+            name="itemSolicitado"
+            placeholder="Ex: Café em Grãos Gourmet - Torra Média"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="quantidade">Quantidade</label>
+          <input
+            type="number"
+            id="quantidade"
+            name="quantidade"
+            min="1"
+            placeholder="Ex: 5"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="foto">Foto do Item / Comprovante (Opcional)</label>
+          <input type="file" id="foto" name="foto" accept="image/*" />
+        </div>
+
+        <button type="submit" class="btn-submit" id="btnEnviar">
+          Enviar Pedido
+        </button>
+
+        <div id="status" class="status-message"></div>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
