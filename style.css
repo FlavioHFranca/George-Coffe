@@ -9,10 +9,10 @@
         background-color: #f7f5f0;
         color: #4a3e3d;
         display: flex;
+        flex-direction: column;
         justify-content: center;
         align-items: center;
         min-height: 100vh;
-        padding: 20px;
       }
 
       .container {
@@ -23,6 +23,7 @@
         max-width: 550px;
         overflow: hidden;
         border-top: 5px solid #8c6239;
+        margin: 20px 0;
       }
 
       .header {
@@ -139,7 +140,7 @@
 
       .status-success {
         background-color: #e6f4ea;
-        color: #137333;
+        color: #01bb3f;
         border: 1px solid #ceead6;
         display: block;
       }
@@ -156,4 +157,19 @@
         color: #1a73e8;
         border: 1px solid #d2e3fc;
         display: block;
+      }
+
+      .footer{
+        background-color: #8c6239;
+        width: 100%;
+        padding: 20px;
+        margin: 20px 0;
+        font-size: 12px;
+        text-align: center;
+        justify-content: center;
+        color: #ffffff;
+      }
+      ul{
+        margin: 20px 0;
+        list-style: none;
       }
